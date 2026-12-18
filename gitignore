@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Editor and local files
+.vscode/
+.streamlit/secrets.toml
+.env
+
+# Old data version (the cleaned CSV is the one used)
+student_depression_dataset_modified.csv

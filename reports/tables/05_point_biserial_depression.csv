@@ -1,0 +1,9 @@
+feature,point_biserial_r,p_value
+Academic Pressure,0.4884,0.0
+Financial Stress,0.3573,0.0
+Social Media Hours Per Day,0.2555,0.0
+Age,-0.2096,0.0
+Study Satisfaction,-0.1926,0.0
+Study Hours,0.1825,0.0
+Sleep Duration,-0.067,2e-06
+CGPA,0.0228,0.107512

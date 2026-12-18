@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+venv/
+.venv/
+.vscode/
+.env
+student_depression_dataset_modified.csv

@@ -1,0 +1,83 @@
+,column,category,count,pct
+0,Gender,Male,2704,54.11
+1,Gender,Female,2293,45.89
+2,City,Kalyan,287,5.74
+3,City,Srinagar,255,5.1
+4,City,Vasai-Virar,246,4.92
+5,City,Hyderabad,246,4.92
+6,City,Surat,208,4.16
+7,City,Lucknow,207,4.14
+8,City,Thane,202,4.04
+9,City,Agra,197,3.94
+10,City,Ludhiana,195,3.9
+11,City,Jaipur,190,3.8
+12,City,Patna,182,3.64
+13,City,Chennai,174,3.48
+14,City,Kolkata,174,3.48
+15,City,Visakhapatnam,174,3.48
+16,City,Bhopal,173,3.46
+17,City,Pune,168,3.36
+18,City,Ahmedabad,161,3.22
+19,City,Delhi,139,2.78
+20,City,Rajkot,135,2.7
+21,City,Meerut,134,2.68
+22,City,Vadodara,128,2.56
+23,City,Nagpur,127,2.54
+24,City,Bangalore,127,2.54
+25,City,Varanasi,125,2.5
+26,City,Mumbai,124,2.48
+27,City,Ghaziabad,120,2.4
+28,City,Indore,108,2.16
+29,City,Kanpur,100,2.0
+30,City,Faridabad,96,1.92
+31,City,Nashik,88,1.76
+32,City,ME,1,0.02
+33,City,Harsh,1,0.02
+34,City,Nalini,1,0.02
+35,City,Saanvi,1,0.02
+36,City,'Less Delhi',1,0.02
+37,City,Khaziabad,1,0.02
+38,City,Gaurav,1,0.02
+39,Degree,'Class 12',1089,21.79
+40,Degree,B.Ed,349,6.98
+41,Degree,B.Com,266,5.32
+42,Degree,BCA,261,5.22
+43,Degree,B.Arch,244,4.88
+44,Degree,MSc,223,4.46
+45,Degree,B.Tech,217,4.34
+46,Degree,M.Tech,190,3.8
+47,Degree,MCA,177,3.54
+48,Degree,B.Pharm,166,3.32
+49,Degree,BHM,163,3.26
+50,Degree,BSc,156,3.12
+51,Degree,M.Ed,139,2.78
+52,Degree,BBA,133,2.66
+53,Degree,LLB,131,2.62
+54,Degree,MBBS,118,2.36
+55,Degree,M.Com,117,2.34
+56,Degree,BA,116,2.32
+57,Degree,BE,111,2.22
+58,Degree,M.Pharm,104,2.08
+59,Degree,MD,99,1.98
+60,Degree,MA,97,1.94
+61,Degree,LLM,92,1.84
+62,Degree,MBA,91,1.82
+63,Degree,PhD,86,1.72
+64,Degree,MHM,33,0.66
+65,Degree,ME,26,0.52
+66,Degree,Others,3,0.06
+67,Have you ever had suicidal thoughts ?,Yes,3113,62.3
+68,Have you ever had suicidal thoughts ?,No,1884,37.7
+69,Family History of Mental Illness,No,2551,51.05
+70,Family History of Mental Illness,Yes,2446,48.95
+71,Content Watched,Entertainment,1166,23.33
+72,Content Watched,Memes & Humor,723,14.47
+73,Content Watched,Social Chat,655,13.11
+74,Content Watched,Gaming,598,11.97
+75,Content Watched,Music,580,11.61
+76,Content Watched,Educational,555,11.11
+77,Content Watched,Fitness & Lifestyle,375,7.5
+78,Content Watched,News,345,6.9
+79,Social Activity Level,Moderate,2048,40.98
+80,Social Activity Level,Low,1638,32.78
+81,Social Activity Level,High,1311,26.24

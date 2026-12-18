@@ -1,0 +1,8 @@
+feature,test,p_value,cramers_v,p_adj_BH,significant_BH
+Gender,Chi-square,0.609137627267293,0.0072,0.609138,False
+City,Chi-square,0.21255527346033035,0.0922,0.247981,False
+Degree,Chi-square,3.368156824650083e-12,0.1492,0.0,True
+Have you ever had suicidal thoughts ?,Chi-square,0.0,0.5638,0.0,True
+Family History of Mental Illness,Chi-square,0.00011174128928563531,0.0547,0.000156,True
+Content Watched,Chi-square,2.5246098053063984e-24,0.1595,0.0,True
+Social Activity Level,Chi-square,1.434669313364639e-73,0.2591,0.0,True

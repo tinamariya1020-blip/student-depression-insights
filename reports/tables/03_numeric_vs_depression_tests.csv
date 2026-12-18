@@ -1,0 +1,9 @@
+feature,test,statistic,p_value,effect_size,effect_metric,shapiro_p_nodep,shapiro_p_dep,p_adj_BH,significant_BH
+Age,Mann-Whitney U,3765774.5,7.853486110628424e-49,-0.2431,Rank-biserial r,0.0,0.0,0.0,True
+Academic Pressure,Mann-Whitney U,1345014.5,4.671535933085582e-258,0.556,Rank-biserial r,0.0,0.0,0.0,True
+CGPA,Mann-Whitney U,2947318.0,0.10206700166500017,0.0271,Rank-biserial r,0.0,0.0,0.102067,False
+Study Satisfaction,Mann-Whitney U,3699046.0,3.173447580309775e-42,-0.221,Rank-biserial r,0.0,0.0,0.0,True
+Sleep Duration,Mann-Whitney U,3263119.5,1.4756579500152642e-06,-0.0771,Rank-biserial r,0.0,0.0,2e-06,True
+Study Hours,Mann-Whitney U,2415165.5,1.137566369659249e-34,0.2028,Rank-biserial r,0.0,0.0,0.0,True
+Financial Stress,Mann-Whitney U,1789686.0,2.6310372922203015e-140,0.4092,Rank-biserial r,0.0,0.0,0.0,True
+Social Media Hours Per Day,Mann-Whitney U,2116261.5,1.887482188975219e-74,0.3014,Rank-biserial r,0.0,0.0002,0.0,True

@@ -1,0 +1,17 @@
+,dtype,missing,missing_pct,nunique
+Gender,str,0,0.0,2
+Age,int64,0,0.0,22
+City,str,0,0.0,37
+Academic Pressure,int64,0,0.0,6
+CGPA,float64,0,0.0,316
+Study Satisfaction,int64,0,0.0,6
+Sleep Duration,float64,0,0.0,4
+Degree,str,0,0.0,28
+Have you ever had suicidal thoughts ?,str,0,0.0,2
+Study Hours,int64,0,0.0,13
+Financial Stress,int64,0,0.0,5
+Family History of Mental Illness,str,0,0.0,2
+Social Media Hours Per Day,float64,0,0.0,19
+Content Watched,str,0,0.0,8
+Social Activity Level,str,0,0.0,3
+Depression,int64,0,0.0,2
